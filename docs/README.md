@@ -1,6 +1,6 @@
 # Yalla Documentation
 
-آخر مراجعة: 2026-10-05
+آخر مراجعة: 2026-12-02
 
 هذا المجلد هو مرجع التوثيق الفني والتشغيلي لمشروع Yalla. عند تعارض وثيقة قديمة مع الكود أو workflow فعلي، يكون **الكود + إعدادات النشر الحالية** هما مصدر الحقيقة، ثم يجب تحديث الوثيقة في نفس التغيير.
 
@@ -10,11 +10,14 @@
 |---|---|---|
 | [`../README.md`](../README.md) | نظرة عامة، المكوّنات، روابط الإنتاج | حالي |
 | [`../HANDOFF.md`](../HANDOFF.md) | ملخص تشغيلي سريع للجلسات/المساهمين | حالي |
+| [`GLOSSARY.md`](GLOSSARY.md) | المصطلحات التقنية والتشغيلية الخاصة بالمشروع | حالي |
 | [`03-deployment.md`](03-deployment.md) | تطوير محلي ونشر Backend | حالي |
 | [`11-cloudflare-pages.md`](11-cloudflare-pages.md) | نشر واجهات الويب على Cloudflare Workers | حالي؛ اسم الملف تاريخي |
 | [`12-oracle-cloud-migration.md`](12-oracle-cloud-migration.md) | Oracle: سجل الهجرة + تشغيل الإنتاج | حالي |
 | [`14-cloudflare-security.md`](14-cloudflare-security.md) | إعدادات أمان Cloudflare | تشغيلي |
 | [`15-oracle-media-storage.md`](15-oracle-media-storage.md) | تخزين الوسائط وهجرة FileAsset | حالي |
+| [`16-mongodb-kernel-compatibility.md`](16-mongodb-kernel-compatibility.md) | استرداد MongoDB على Ubuntu 24.04 / Oracle kernel 7.x | سجل حادثة وحل تشغيلي |
+| [`adr/README.md`](adr/README.md) | فهرس Architecture Decision Records | حالي |
 
 ## المعمارية والمنتج
 
@@ -29,6 +32,7 @@
 - [`07-firebase-fcm.md`](07-firebase-fcm.md) — Firebase Cloud Messaging.
 - [`14-cloudflare-security.md`](14-cloudflare-security.md) — Cloudflare/TLS والحماية.
 - [`15-oracle-media-storage.md`](15-oracle-media-storage.md) — التخزين والنسخ الاحتياطي للوسائط.
+- [`16-mongodb-kernel-compatibility.md`](16-mongodb-kernel-compatibility.md) — توافق MongoDB مع نواة Oracle بعد ترقية Ubuntu.
 
 ## Google Play والسياسات
 
