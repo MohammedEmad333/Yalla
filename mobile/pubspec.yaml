@@ -15,8 +15,8 @@ dependencies:
   google_fonts: ^6.2.1
 
   # الشبكة والتخزين
-  http: ^1.2.0
-  http_parser: ^4.0.2 # لتحديد نوع محتوى الصورة عند الرفع (multipart)
+  http: ^1.7.0
+  http_parser: ^4.1.3 # لتحديد نوع محتوى الصورة عند الرفع (multipart)
   cached_network_image: ^3.4.1 # كاش دائم لصور المطاعم والأصناف
   flutter_secure_storage: ^9.2.2
   package_info_plus: ^8.1.2
